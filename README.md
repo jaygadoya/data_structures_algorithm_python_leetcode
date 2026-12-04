@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0242-valid-anagram) |
 | [1207-unique-number-of-occurrences](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0242-valid-anagram) |
 ## Array
 |  |
@@ -40,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0334-increasing-triplet-subsequence) |
@@ -125,4 +128,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0238-product-of-array-except-self) |
 | [1732-find-the-highest-altitude](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1732-find-the-highest-altitude) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
