@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0001-two-sum) |
+| [0048-rotate-image](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0169-majority-element) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0048-rotate-image) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Stack
@@ -140,4 +142,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0169-majority-element) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
