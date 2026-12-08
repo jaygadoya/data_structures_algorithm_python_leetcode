@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0075-sort-colors) |
+| [0118-pascals-triangle](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0283-move-zeroes) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0022-generate-parentheses) |
+| [0118-pascals-triangle](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0118-pascals-triangle) |
 | [0392-is-subsequence](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0392-is-subsequence) |
 ## Backtracking
 |  |
