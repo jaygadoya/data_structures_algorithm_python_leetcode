@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0018-4sum) |
 | [0048-rotate-image](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0118-pascals-triangle) |
 | [0169-majority-element](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0169-majority-element) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0118-pascals-triangle) |
 | [0392-is-subsequence](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0392-is-subsequence) |
 ## Backtracking
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0169-majority-element) |
 ## Counting
 |  |
