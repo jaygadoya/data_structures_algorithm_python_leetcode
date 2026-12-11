@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0048-rotate-image) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
