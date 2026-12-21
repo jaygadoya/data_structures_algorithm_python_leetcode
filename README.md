@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0242-valid-anagram) |
+| [0560-subarray-sum-equals-k](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1207-unique-number-of-occurrences](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 ## String
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0334-increasing-triplet-subsequence) |
+| [0560-subarray-sum-equals-k](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0605-can-place-flowers) |
 | [1207-unique-number-of-occurrences](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1732-find-the-highest-altitude](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1732-find-the-highest-altitude) |
 ## Divide and Conquer
 |  |
