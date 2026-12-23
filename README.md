@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0118-pascals-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0283-move-zeroes) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0075-sort-colors) |
 | [0151-reverse-words-in-a-string](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0189-rotate-array](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0392-is-subsequence) |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0048-rotate-image) |
+| [0189-rotate-array](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0189-rotate-array) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Stack
