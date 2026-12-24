@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0189-rotate-array) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -179,8 +180,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0069-sqrtx) |
 ## Union-Find
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
