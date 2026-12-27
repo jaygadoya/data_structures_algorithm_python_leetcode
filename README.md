@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0560-subarray-sum-equals-k](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0605-can-place-flowers) |
+| [0875-koko-eating-bananas](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0875-koko-eating-bananas) |
 | [1207-unique-number-of-occurrences](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0069-sqrtx) |
+| [0875-koko-eating-bananas](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Union-Find
 |  |
