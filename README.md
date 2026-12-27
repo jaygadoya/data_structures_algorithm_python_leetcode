@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1732-find-the-highest-altitude](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1732-find-the-highest-altitude) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0162-find-peak-element) |
 | [0875-koko-eating-bananas](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/jaygadoya/data_structures_algorithm_python_leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 ## Union-Find
 |  |
 | ------- |
